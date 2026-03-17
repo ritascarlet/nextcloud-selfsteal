@@ -5,5 +5,5 @@ services:
     build: .
     container_name: nextcloud-selfsteal
     ports:
-      - "8090:80"
+      - "9449:80"
     restart: unless-stopped
